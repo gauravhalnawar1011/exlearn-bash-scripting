@@ -1,0 +1,4 @@
+#!/usr/bin/csh
+
+echo "hello from the csh shell in the scripting"
+
